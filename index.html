@@ -1,0 +1,74 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="theme-color" content="#F5F8FF">
+  <meta name="description" content="Learn web development, app development, Linux, and Ubuntu the easy way with beginner-friendly lessons and hands-on practice.">
+  <title>Study Easy — Learn Programming the Easy Way</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800;900&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/highlight.js/11.9.0/styles/atom-one-dark.min.css">
+  <link rel="stylesheet" href="styles.css">
+  <script src="https://cdn.jsdelivr.net/npm/@supabase/supabase-js@2"></script>
+  <script src="supabase-config.js"></script>
+  <script src="learning-content.js"></script>
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/highlight.js/11.9.0/highlight.min.js" defer></script>
+  <script src="ai-tutor.js" defer></script>
+  <script src="app.js" defer></script>
+</head>
+<body class="light-mode">
+  <div class="app-shell">
+    <aside class="sidebar" id="sidebar">
+      <a class="brand" href="#" data-page="home" aria-label="Study Easy home">
+        <span class="brand-mark"><span></span><span></span><span></span></span>
+        <span>study<span class="brand-light">easy</span></span>
+      </a>
+      <nav class="side-nav" aria-label="Main navigation">
+        <div class="nav-section-label">EXPLORE</div>
+        <button class="nav-link active" data-page="home"><span class="nav-icon">⌂</span>Home</button>
+        <button class="nav-link" data-page="courses"><span class="nav-icon">▤</span>All courses</button>
+        <button class="nav-link" data-page="learning-paths"><span class="nav-icon">↗</span>Learning paths</button>
+        <button class="nav-link" data-page="projects"><span class="nav-icon">◈</span>Projects</button>
+        <div class="nav-section-label">PRACTICE</div>
+        <button class="nav-link" data-page="linux-terminal"><span class="nav-icon">$_</span>Linux terminal</button>
+        <button class="nav-link" data-page="playground"><span class="nav-icon">〈/〉</span>Coding practice</button>
+        <button class="nav-link" data-page="ai-tutor"><span class="nav-icon">✦</span>AI programming tutor</button>
+        <div class="nav-section-label">COMMUNITY</div>
+        <button class="nav-link" data-page="community"><span class="nav-icon">◎</span>Community</button>
+        <button class="nav-link" data-page="leaderboard"><span class="nav-icon">♛</span>Leaderboard</button>
+      </nav>
+      <div class="sidebar-label course-label">LEARNING PATHS</div>
+      <div id="sidebar-courses" class="sidebar-courses"></div>
+      <div id="session-links"></div>
+      <div class="sidebar-bottom">
+        <div class="sidebar-tip">
+          <div class="tip-spark">✦</div>
+          <strong>Little by little</strong>
+          <p>Every expert was once a beginner. Keep showing up!</p>
+        </div>
+        <button class="nav-link" id="theme-toggle"><span class="nav-icon" id="theme-icon">☼</span><span id="theme-label">Light mode</span></button>
+        <div class="profile-row"><div class="avatar" id="sidebar-avatar">S</div><div><strong id="sidebar-user-name">Student</strong><small id="sidebar-user-handle">Learning explorer</small></div><span class="profile-more">···</span></div>
+      </div>
+    </aside>
+
+    <main class="main-area">
+      <header class="topbar">
+        <button class="icon-button mobile-menu" id="menu-toggle" aria-label="Open menu">☰</button>
+        <div class="breadcrumb"><span>Study Easy</span><span class="crumb-slash">/</span><strong id="breadcrumb-current">Dashboard</strong></div>
+        <div class="topbar-actions">
+          <label class="search-box"><span>⌕</span><input id="lesson-search" type="search" placeholder="Search lessons..." autocomplete="off"><kbd>Ctrl K</kbd></label>
+          <button class="icon-button notification-button" data-page="dashboard" aria-label="Your learning progress" title="Your learning progress">♧<i></i></button>
+          <div id="account-actions" class="account-actions"></div>
+        </div>
+      </header>
+
+      <div id="app-status" class="app-status" role="status" aria-live="polite" hidden></div>
+      <div class="page-content" id="page-content"></div>
+      <footer class="footer"><span>Made for curious minds.</span><span class="footer-policy-links"><a href="privacy.html">Privacy Policy (draft)</a><a href="terms.html">Terms of Service (draft)</a></span><span>© 2026 Study Easy <b>·</b> Learn at your own pace</span></footer>
+    </main>
+  </div>
+  <div class="mobile-backdrop" id="mobile-backdrop"></div>
+</body>
+</html>
